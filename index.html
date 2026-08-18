@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Technocracy | Official Technical Committee of NIT Raipur</title>
+  <meta name="description" content="Official technical committee of NIT Raipur, fostering innovation, technical skills, and orchestrating Aavartan, Vigyaan, and Ignite." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Core CSS (Pure CSS3 - works directly in browser/VS Code & Vite) -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- Interactive Quantum Canvas Particle Realm -->
+  <canvas id="quantum-canvas"></canvas>
+
+  <!-- Unobtrusive Quantum Particle Density Performance Controller -->
+  <div class="quantum-density-widget" id="quantum-density-widget" title="Adjust particle density for performance. Hotkey: Press 'D'">
+    <div class="density-widget-header" title="Click to cycle density">
+      <div class="density-orb"></div>
+      <span style="font-weight: 700; letter-spacing: 0.1em;">QUANTUM</span>
+    </div>
+    <div class="density-btn-group">
+      <button class="density-chip" data-density="low" title="Low density for smooth battery/device performance">LOW</button>
+      <button class="density-chip active" data-density="medium" title="Medium balanced quantum particle field">MED</button>
+      <button class="density-chip" data-density="high" title="High density maximum immersion">HIGH</button>
+    </div>
+    <span class="density-hotkey-badge" title="Shortcut key">D</span>
+  </div>
+
+  <!-- Left Vertical Spine -->
+  <div class="vertical-spine">
+    <div class="spine-line"></div>
+    <div class="spine-logo-container" style="display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin: 0.5rem 0;">
+      <svg viewBox="0 0 200 200" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="80" stroke="rgba(0, 240, 255, 0.4)" stroke-width="2" stroke-dasharray="4 6" />
+        <circle cx="100" cy="100" r="64" fill="#05070f" stroke="#00f0ff" stroke-width="4" />
+        <polygon points="104,42 93,92 108,92 92,158 112,104 98,104" fill="#00f0ff" stroke="#ffffff" stroke-width="1.5" />
+      </svg>
+    </div>
+    <span class="spine-text">HAIL TECHNOCRACY</span>
+    <div class="spine-line"></div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header">
+    <div class="site-container">
+      <div class="nav-inner">
+        <a href="#hero" class="brand-logo" title="The Technocracy - NIT Raipur">
+          <div class="brand-logo-emblem-wrap">
+            <svg class="technocracy-nav-emblem" viewBox="0 0 200 200" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Team Technocracy Official Emblem">
+              <defs>
+                <linearGradient id="nav-globe-border" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f0ff" />
+                  <stop offset="50%" stop-color="#8b5cf6" />
+                  <stop offset="100%" stop-color="#ec4899" />
+                </linearGradient>
+                <linearGradient id="nav-wings" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#00f0ff" />
+                  <stop offset="50%" stop-color="#cffafe" />
+                  <stop offset="100%" stop-color="#a855f7" />
+                </linearGradient>
+                <linearGradient id="nav-bolt" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="40%" stop-color="#e0f7fa" />
+                  <stop offset="80%" stop-color="#00f0ff" />
+                  <stop offset="100%" stop-color="#0284c7" />
+                </linearGradient>
+                <linearGradient id="nav-continent-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+              <!-- Cybernetic Wings (Left & Right) -->
+              <g opacity="0.95">
+                <path d="M 68 100 C 50 94, 22 84, 4 66 C 20 84, 40 102, 64 110 C 44 112, 18 108, 10 98 C 24 118, 50 126, 70 124 Z" fill="url(#nav-wings)" />
+                <path d="M 132 100 C 150 94, 178 84, 196 66 C 180 84, 160 102, 136 110 C 156 112, 182 108, 190 98 C 176 118, 150 126, 130 124 Z" fill="url(#nav-wings)" />
+              </g>
+              <!-- Outer Fine Orbit Ring -->
+              <circle cx="100" cy="100" r="68" stroke="rgba(0, 240, 255, 0.45)" stroke-width="1.5" stroke-dasharray="4 6" />
+              <!-- Central Globe Sphere Solid Body -->
+              <circle cx="100" cy="100" r="54" fill="#050814" stroke="url(#nav-globe-border)" stroke-width="3.5" />
+              <!-- Latitudinal & Longitudinal Grid Guides -->
+              <ellipse cx="100" cy="100" rx="54" ry="24" stroke="rgba(0, 240, 255, 0.2)" stroke-width="1" fill="none" />
+              <line x1="46" y1="100" x2="154" y2="100" stroke="rgba(0, 240, 255, 0.25)" stroke-width="1" />
+              <!-- Clear-Cut Earth Continents (Solid Teal/Cyan Silhouettes) -->
+              <g fill="url(#nav-continent-fill)" opacity="0.9">
+                <path d="M 64 72 Q 70 60, 80 62 Q 87 66, 88 76 Q 82 80, 78 88 Q 74 94, 76 102 Q 71 100, 67 92 Q 60 82, 64 72 Z" />
+                <path d="M 77 108 Q 85 112, 86 123 Q 83 136, 77 143 Q 73 140, 71 128 Q 73 116, 77 108 Z" />
+                <path d="M 115 64 Q 125 61, 134 67 Q 138 77, 132 85 Q 125 87, 118 81 Q 112 75, 115 64 Z" />
+                <path d="M 116 90 Q 128 88, 136 98 Q 138 114, 130 130 Q 122 138, 116 128 Q 112 113, 114 100 Z" />
+                <circle cx="144" cy="84" r="3" />
+                <circle cx="140" cy="93" r="2.5" />
+                <circle cx="62" cy="65" r="2.5" />
+              </g>
+              <!-- Thunderbolt Dark Protective Shield to eliminate overlaps -->
+              <polygon points="106,32 90,88 110,88 88,168 116,104 96,104" fill="#050814" stroke="#050814" stroke-width="6" stroke-linejoin="miter" />
+              <!-- Razor-Sharp Center Thunderbolt -->
+              <polygon points="106,34 91,90 109,90 90,166 114,102 96,102" fill="url(#nav-bolt)" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="miter" />
+              <circle cx="106" cy="34" r="2.5" fill="#ffffff" />
+              <circle cx="90" cy="166" r="2.5" fill="#00f0ff" />
+            </svg>
+          </div>
+          <div class="brand-text-block">
+            <span class="brand-name">The TechnoCracy</span>
+            <span class="brand-subtext">NIT RAIPUR</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#impact-stats" class="nav-link">Impact</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#sponsors" class="nav-link">Sponsors</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn-vigyaan-nav" data-open-modal="vigyaan">VIGYAAN '26</button>
+          <button class="btn-mobile-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Body Content -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="site-container">
+        <div class="hero-grid">
+          <!-- Left Column -->
+          <div class="hero-content">
+            <div class="hero-tag">
+              <div class="tag-line"></div>
+              <span class="tag-text">PROBABILITY CLOUD :: 01</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-title-team">TEAM</span>
+              <span class="hero-title-gradient">TECHNOCRACY</span>
+            </h1>
+
+            <p class="hero-tagline">
+              The Official Technical Committee of National Institute of Technology, Raipur. Dedicated to fostering innovation, technical skills, and orchestrating Central India's pinnacle technical symposium.
+            </p>
+
+            <div class="hero-cta-group">
+              <button class="btn-primary" data-open-modal="vigyaan">
+                <span>VIGYAAN</span>
+                <span>↗</span>
+              </button>
+              <button class="btn-secondary" data-open-modal="ignite">
+                <span>🔥 IGNITE</span>
+              </button>
+            </div>
+
+            <div class="hero-meta-strip">
+              <div>
+                <span class="meta-label">VENUE</span>
+                <span>NIT Raipur Campus</span>
+              </div>
+              <div style="width: 1px; height: 1.5rem; background: rgba(255,255,255,0.1);"></div>
+              <div>
+                <span class="meta-label">EDITION</span>
+                <span>Aavartan '26</span>
+              </div>
+              <div style="width: 1px; height: 1.5rem; background: rgba(255,255,255,0.1);"></div>
+              <div>
+                <span class="meta-label">PARADIGM</span>
+                <span>Ψ(x,t) Quantum</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="hero-card-stack">
+            <div class="glass-card">
+              <span style="font-family: monospace; font-size: 0.7rem; color: var(--cyan-glow); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 0.5rem;">✦ ABOUT ETHOS</span>
+              <p class="quote-text">
+                “The measure of a real champion is not whether they can triumph, but whether they can overcome defeat.”
+              </p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+              <div class="stat-box">
+                <div class="stat-number">6 Lacs+</div>
+                <div class="stat-label">Prizes</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-number">200+</div>
+                <div class="stat-label">Participants</div>
+              </div>
+            </div>
+
+            <div class="glass-card" style="border-left: 2px solid var(--purple-glow);">
+              <span style="font-family: monospace; font-size: 0.65rem; color: #71717a; letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 0.35rem;">OUR JOURNEY</span>
+              <p style="font-style: italic; font-size: 0.8rem; color: #d4d4d8; line-height: 1.5;">
+                “Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">ABOUT</h2>
+          <div class="section-divider"></div>
+          <span class="section-badge">NIT RAIPUR // EST. 2007</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: stretch;">
+          <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <span style="font-family: monospace; font-size: 0.75rem; color: var(--cyan-glow); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 0.75rem; font-weight: bold;">
+                ● OFFICIAL TECHNICAL COMMITTEE
+              </span>
+              <p style="font-size: 1.05rem; color: #e4e4e7; line-height: 1.7; margin-bottom: 2rem;">
+                Team Technocracy is the official technical committee of NIT Raipur, dedicated to fostering innovation, technical skills, and a passion for technology among students. We organize various technical events under the Aavartan fest, workshops, and projects throughout the year.
+              </p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem;">
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 0.85rem; color: #ffffff; text-transform: uppercase; margin-bottom: 0.25rem;">Innovation</h4>
+                <p style="font-size: 0.75rem; color: #a1a1aa;">R&D and engineering models.</p>
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 0.85rem; color: #ffffff; text-transform: uppercase; margin-bottom: 0.25rem;">Skill Craft</h4>
+                <p style="font-size: 0.75rem; color: #a1a1aa;">Coding, robotics, and design.</p>
+              </div>
+              <div>
+                <h4 style="font-family: var(--font-heading); font-size: 0.85rem; color: #ffffff; text-transform: uppercase; margin-bottom: 0.25rem;">Leadership</h4>
+                <p style="font-size: 0.75rem; color: #a1a1aa;">Pan-India fest orchestration.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between; border-color: rgba(168, 85, 247, 0.3);">
+            <div>
+              <span style="font-family: monospace; font-size: 0.7rem; color: var(--purple-glow); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 1rem;">
+                THE CHAMPION'S CREED
+              </span>
+              <blockquote class="quote-text" style="font-size: 1.25rem; font-weight: 700; color: #ffffff; line-height: 1.6;">
+                “The measure of a real champion is not whether they can triumph, but whether they can overcome defeat.”
+              </blockquote>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; display: flex; justify-content: space-between; font-family: monospace; font-size: 0.75rem; color: #71717a;">
+              <span>Technocracy Ethos</span>
+              <span style="color: var(--purple-glow);">NIT Raipur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT STATS SECTION -->
+    <section id="impact-stats" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">IMPACT METRICS</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-number stat-count" data-target="6" data-suffix=" Lacs+">0</div>
+            <div class="stat-label">Prizes Pool</div>
+            <p style="font-size: 0.7rem; color: #71717a; margin-top: 0.5rem;">Across national hackathons & contests</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="stat-number stat-count" data-target="200" data-suffix="+">0</div>
+            <div class="stat-label">Innovators</div>
+            <p style="font-size: 0.7rem; color: #71717a; margin-top: 0.5rem;">Vigyaan finalists & exhibition teams</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="stat-number stat-count" data-target="10000" data-suffix="+">0</div>
+            <div class="stat-label">Reach</div>
+            <p style="font-size: 0.7rem; color: #71717a; margin-top: 0.5rem;">Student network across colleges</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="stat-number stat-count" data-target="50" data-suffix="+">0</div>
+            <div class="stat-label">Events & Workshops</div>
+            <p style="font-size: 0.7rem; color: #71717a; margin-top: 0.5rem;">Masterclasses, arena wars & talks</p>
+          </div>
+
+          <div class="stat-box">
+            <div class="stat-number stat-count" data-target="30" data-suffix="+">0</div>
+            <div class="stat-label">Projects & Tech</div>
+            <p style="font-size: 0.7rem; color: #71717a; margin-top: 0.5rem;">Full-stack platforms & robotics cages</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP INITIATIVES -->
+    <section id="events" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">FLAGSHIP INITIATIVES</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="flagship-grid">
+          <!-- Aavartan -->
+          <div class="glass-card flagship-card">
+            <div>
+              <span class="flagship-badge">ANNUAL TECHFEST</span>
+              <h3 class="flagship-title">AAVARTAN</h3>
+              <p class="flagship-tagline">Central India's Largest Technical Fest</p>
+              <p class="flagship-desc">
+                The grand annual technical extravaganza of NIT Raipur. Bringing together thousands of visionary students, researchers, and innovators for hackathons, guest lectures, robotics arenas, and technical exhibitions.
+              </p>
+              <ul class="flagship-features">
+                <li>National Level Hackathons & Coding Sprints</li>
+                <li>RoboWars, Maze Solvers & Drone Arenas</li>
+                <li>Distinguished Scientist & Leader Keynotes</li>
+                <li>Mega Technical Workshops & Hardware Expos</li>
+              </ul>
+            </div>
+            <button class="btn-secondary" data-open-modal="aavartan" style="width: 100%; justify-content: center;">
+              <span>Explore AAVARTAN ↗</span>
+            </button>
+          </div>
+
+          <!-- Vigyaan -->
+          <div class="glass-card flagship-card">
+            <div>
+              <span class="flagship-badge" style="border-color: rgba(168, 85, 247, 0.4); color: var(--purple-glow);">FLAGSHIP EXHIBITION</span>
+              <h3 class="flagship-title">VIGYAAN</h3>
+              <p class="flagship-tagline">National Science & Innovation Exhibition</p>
+              <p class="flagship-desc">
+                The centerpiece science competition where interdisciplinary student teams present tangible research projects, working hardware models, and transformative tech solutions evaluated by esteemed faculties.
+              </p>
+              <ul class="flagship-features">
+                <li>Multi-Domain Research & Project Tracks</li>
+                <li>Direct Incubation & Prototype Mentorship</li>
+                <li>Cash Prizes & Certification of Excellence</li>
+                <li>High-Impact Evaluation by Industry Jury</li>
+              </ul>
+            </div>
+            <button class="btn-secondary" data-open-modal="vigyaan" style="width: 100%; justify-content: center;">
+              <span>Explore VIGYAAN ↗</span>
+            </button>
+          </div>
+
+          <!-- Ignite -->
+          <div class="glass-card flagship-card">
+            <div>
+              <span class="flagship-badge" style="border-color: rgba(245, 158, 11, 0.4); color: var(--amber-glow);">INDUCTION CRUCIBLE</span>
+              <h3 class="flagship-title">IGNITE</h3>
+              <p class="flagship-tagline">Intra-NIT Raipur Technical Induction</p>
+              <p class="flagship-desc">
+                The induction crucible designed to ignite freshman curiosity and hone practical skills across software engineering, robotics, CAD modeling, circuit design, and algorithmic problem-solving.
+              </p>
+              <ul class="flagship-features">
+                <li>Hands-on Novice-to-Pro Bootcamps</li>
+                <li>Competitive Coding & Web Sprints</li>
+                <li>CAD 3D Modeling & Circuit Simulators</li>
+                <li>Peer-to-Peer Technical Mentorship</li>
+              </ul>
+            </div>
+            <button class="btn-secondary" data-open-modal="ignite" style="width: 100%; justify-content: center;">
+              <span>Explore IGNITE ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR JOURNEY SECTION -->
+    <section id="journey" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">OUR JOURNEY</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="glass-card" style="border-left: 3px solid var(--purple-glow); max-width: 780px; margin-bottom: 3rem;">
+          <span style="font-family: monospace; font-size: 0.65rem; color: #71717a; text-transform: uppercase; letter-spacing: 0.2em; display: block; margin-bottom: 0.5rem;">
+            Philosophical Anchor
+          </span>
+          <blockquote class="quote-text" style="font-size: 1.15rem; font-weight: 700; color: #ffffff;">
+            “Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present.”
+          </blockquote>
+          <span style="display: block; margin-top: 0.75rem; font-family: monospace; font-size: 0.75rem; color: var(--purple-glow);">
+            Technocracy Legacy // NIT Raipur
+          </span>
+        </div>
+
+        <div class="timeline-tree">
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="timeline-content">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: var(--cyan-glow);">2007</span>
+                <span style="font-family: monospace; font-size: 0.65rem; padding: 0.2rem 0.5rem; background: rgba(255,255,255,0.05); border-radius: 4px; color: #a1a1aa;">FOUNDATION</span>
+              </div>
+              <h4 style="font-family: var(--font-heading); font-size: 1rem; color: #ffffff; margin-bottom: 0.25rem;">Genesis of Technocracy</h4>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Conceived at NIT Raipur with a visionary mission to unite engineering departments into a singular, high-caliber technical crucible for student innovation.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="timeline-content">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: var(--cyan-glow);">2014</span>
+                <span style="font-family: monospace; font-size: 0.65rem; padding: 0.2rem 0.5rem; background: rgba(255,255,255,0.05); border-radius: 4px; color: #a1a1aa;">EXPANSION</span>
+              </div>
+              <h4 style="font-family: var(--font-heading); font-size: 1rem; color: #ffffff; margin-bottom: 0.25rem;">Aavartan Renaissance</h4>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Aavartan expanded into Central India’s preeminent technical symposium, inaugurating nationwide competitive tracks in robotics and algorithmic challenges.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="timeline-content">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: var(--cyan-glow);">2019</span>
+                <span style="font-family: monospace; font-size: 0.65rem; padding: 0.2rem 0.5rem; background: rgba(255,255,255,0.05); border-radius: 4px; color: #a1a1aa;">INNOVATION</span>
+              </div>
+              <h4 style="font-family: var(--font-heading); font-size: 1rem; color: #ffffff; margin-bottom: 0.25rem;">Vigyaan Science Exhibition Launch</h4>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Instituted Vigyaan as the premier model exhibition platform, connecting university research with real-world sustainability and hardware challenges.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-node"></div>
+            <div class="timeline-content">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                <span style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: var(--cyan-glow);">2024–Present</span>
+                <span style="font-family: monospace; font-size: 0.65rem; padding: 0.2rem 0.5rem; background: rgba(255,255,255,0.05); border-radius: 4px; color: #a1a1aa;">QUANTUM PARADIGM</span>
+              </div>
+              <h4 style="font-family: var(--font-heading); font-size: 1rem; color: #ffffff; margin-bottom: 0.25rem;">The Quantum Era</h4>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Embracing cutting-edge domains in AI/ML, Quantum Computing explorations, smart hardware IoT, and hybrid pan-India hackathons engaging 10,000+ engineers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOHN LASSETER QUOTE INTERLUDE -->
+    <section class="section-wrapper" style="padding: 3rem 0;">
+      <div class="site-container">
+        <div class="glass-card" style="text-align: center; padding: 3.5rem 2rem;">
+          <span style="font-family: monospace; font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: #71717a; display: block; margin-bottom: 1rem;">
+            THE ART & TECHNOLOGY SYNERGY
+          </span>
+          <blockquote style="font-family: var(--font-heading); font-size: clamp(1.2rem, 3vw, 2rem); font-weight: 700; color: #ffffff; line-height: 1.5; max-width: 800px; margin: 0 auto 1rem auto;">
+            “The art challenges the technology, and the technology inspires the art.”
+          </blockquote>
+          <span style="font-family: monospace; font-size: 0.8rem; color: var(--cyan-glow); text-transform: uppercase; letter-spacing: 0.15em;">
+            – John Lasseter
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION (2 COLUMNS) -->
+    <section id="faq" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">FAQ</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="faq-grid">
+          <!-- Left Column -->
+          <div>
+            <span style="font-family: monospace; font-size: 0.75rem; color: var(--cyan-glow); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 1rem;">
+              General & Membership
+            </span>
+
+            <div class="faq-item active">
+              <button class="faq-header">
+                <span>What is Team Technocracy?</span>
+                <span class="faq-icon">−</span>
+              </button>
+              <div class="faq-body">
+                Team Technocracy is the official technical committee of the National Institute of Technology, Raipur. We spearhead technical culture across the institute, organizing Aavartan, the Vigyaan national science exhibition, Ignite, hackathons, and student projects.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>How can I join Team Technocracy?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                Recruitments are conducted annually for first- and second-year undergraduate students of NIT Raipur. The selection pipeline consists of domain task submissions followed by technical interviews and peer interactions.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>What are the perks of joining?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                Members gain hands-on technical mastery in Web/App Development, AI/ML, Robotics, VFX, Design, and Corporate Sponsorships, while building high-impact real-world portfolios and executive leadership skills.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>What kind of events do you organize?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                We orchestrate Aavartan techfest, Vigyaan science exhibition, Ignite induction fest, 24-48hr hackathons, competitive programming contests, RoboWars, CAD modeling challenges, and technical masterclasses.
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div>
+            <span style="font-family: monospace; font-size: 0.75rem; color: var(--purple-glow); letter-spacing: 0.15em; text-transform: uppercase; display: block; margin-bottom: 1rem;">
+              Vigyaan & Participation
+            </span>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>Why should I choose Team Technocracy?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                As the apex technical committee of NIT Raipur, Technocracy provides unmatched scale, cross-disciplinary development, and direct alumni mentorship across top tech companies worldwide.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>Can non-technical students join?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                Absolutely! Technocracy includes Public Relations, Sponsorship & Corporate Relations, Graphic Design & VFX, Content Writing, Event Management, and Logistics. We value creativity and dedication as much as coding.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>What is Vigyaan?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                Vigyaan is the flagship national science and technology exhibition of NIT Raipur under Aavartan, where student teams present working prototypes tackling sustainability, robotics, healthcare, and smart cities.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>How to participate in Vigyaan?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                Teams (2 to 4 members) register during the official registration window via our portal by submitting a problem statement abstract, followed by prototype demonstration rounds and live exhibition at NIT Raipur.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>What are the eligibility criteria?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                For Vigyaan: Open to all undergraduate and postgraduate students from recognized technical institutes across India. For committee recruitment: Open to enrolled 1st and 2nd year students of NIT Raipur.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPONSORS & PARTNERS -->
+    <section id="sponsors" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">SPONSORS & PARTNERS</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="sponsors-grid">
+          <div class="sponsor-card">
+            <span class="sponsor-name">Intel</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Computing Innovation</span>
+            <span class="sponsor-tier">Title Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">Google Cloud</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Cloud Infrastructure</span>
+            <span class="sponsor-tier">Platinum Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">GitHub</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Developer Ecosystem</span>
+            <span class="sponsor-tier">Platinum Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">Red Bull</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Official Energy Partner</span>
+            <span class="sponsor-tier">Gold Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">Schneider Electric</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Sustainability Track</span>
+            <span class="sponsor-tier">Gold Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">Polygon</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Web3 & Blockchain</span>
+            <span class="sponsor-tier">Silver Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">GeeksforGeeks</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Learning Partner</span>
+            <span class="sponsor-tier">Silver Tier</span>
+          </div>
+
+          <div class="sponsor-card">
+            <span class="sponsor-name">Devfolio</span>
+            <span style="font-size: 0.7rem; color: #71717a;">Hackathon Platform</span>
+            <span class="sponsor-tier">Silver Tier</span>
+          </div>
+        </div>
+
+        <div class="glass-card" style="margin-top: 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;">
+          <div>
+            <h4 style="font-family: var(--font-heading); font-size: 1rem; color: #ffffff; margin-bottom: 0.25rem;">Interested in partnering for Aavartan '26?</h4>
+            <p style="font-size: 0.75rem; color: #a1a1aa;">Connect directly with our Corporate Relations & Sponsorship wing.</p>
+          </div>
+          <a href="mailto:nitr.technocracy@gmail.com?subject=Sponsorship%20Inquiry%20-%20Aavartan%202026" class="btn-primary" style="font-size: 0.75rem; padding: 0.75rem 1.5rem;">
+            <span>Partner With Us ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM DOMAINS -->
+    <section id="team" class="section-wrapper">
+      <div class="site-container">
+        <div class="section-header">
+          <h2 class="section-title">THE TEAM</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="team-tabs">
+          <button class="team-tab-btn active" data-filter="all">All Wings</button>
+          <button class="team-tab-btn" data-filter="tech">Tech & Robotics</button>
+          <button class="team-tab-btn" data-filter="design">Design & VFX</button>
+          <button class="team-tab-btn" data-filter="management">PR & Management</button>
+        </div>
+
+        <div class="team-grid">
+          <!-- Tech Wing -->
+          <div class="glass-card team-card" data-category="tech">
+            <div>
+              <h3 class="team-domain-name">Technical & Software Wing</h3>
+              <div class="team-domain-role">Full-Stack, Cloud & App Architecture</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Engineers web portals, registration systems, mobile applications, and handles real-time live fest infrastructure with high availability.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">React / Next.js</span>
+              <span class="skill-tag">Node / Cloud Run</span>
+              <span class="skill-tag">Tailwind</span>
+              <span class="skill-tag">CI/CD</span>
+            </div>
+          </div>
+
+          <!-- Robotics Division -->
+          <div class="glass-card team-card" data-category="tech">
+            <div>
+              <h3 class="team-domain-name">Robotics & Hardware Division</h3>
+              <div class="team-domain-role">Embedded Systems & Automation</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Architects arena robotics, RoboWars combat cages, automated maze solvers, microcontrollers, and IoT sensor networks.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">Arduino & STM32</span>
+              <span class="skill-tag">ROS</span>
+              <span class="skill-tag">CAD Modeling</span>
+              <span class="skill-tag">Sensors</span>
+            </div>
+          </div>
+
+          <!-- Design & VFX -->
+          <div class="glass-card team-card" data-category="design">
+            <div>
+              <h3 class="team-domain-name">Design & Creative VFX</h3>
+              <div class="team-domain-role">Visual Identity, 3D & Brand Language</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Crafts the futuristic visual identity, 3D renders, video teasers, brochures, and immersive holographic stage aesthetics for all fest tracks.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">Blender 3D</span>
+              <span class="skill-tag">Figma UI/UX</span>
+              <span class="skill-tag">After Effects</span>
+              <span class="skill-tag">Motion Graphics</span>
+            </div>
+          </div>
+
+          <!-- PR & Sponsorship -->
+          <div class="glass-card team-card" data-category="management">
+            <div>
+              <h3 class="team-domain-name">Public Relations & Sponsorship</h3>
+              <div class="team-domain-role">Corporate Outreach & Media Partnerships</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Secures industry sponsorships, drives national press coverage, and builds long-lasting corporate alliances with tech leaders.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">Corporate Pitching</span>
+              <span class="skill-tag">Media Relations</span>
+              <span class="skill-tag">Budgeting</span>
+              <span class="skill-tag">Alumni</span>
+            </div>
+          </div>
+
+          <!-- Event Management -->
+          <div class="glass-card team-card" data-category="management">
+            <div>
+              <h3 class="team-domain-name">Event Management & Logistics</h3>
+              <div class="team-domain-role">Operational Precision & Stage Execution</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Ensures seamless guest hospitality, auditorium management, schedule synchronization, and venue logistics.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">Operations</span>
+              <span class="skill-tag">Crowd Control</span>
+              <span class="skill-tag">Stage Logistics</span>
+            </div>
+          </div>
+
+          <!-- Executive Council -->
+          <div class="glass-card team-card" data-category="management">
+            <div>
+              <h3 class="team-domain-name">Executive & Research Council</h3>
+              <div class="team-domain-role">Strategic Leadership & Faculty Synergy</div>
+              <p style="font-size: 0.8rem; color: #a1a1aa; line-height: 1.5;">
+                Provides overarching committee guidance, judges panel curation for Vigyaan, ethical compliance, and institutional alignment.
+              </p>
+            </div>
+            <div class="team-skills-strip">
+              <span class="skill-tag">Strategic Planning</span>
+              <span class="skill-tag">Research Curation</span>
+              <span class="skill-tag">Leadership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div>
+          <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.75rem;">
+            <svg viewBox="0 0 200 200" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="70" stroke="rgba(0, 240, 255, 0.4)" stroke-width="2" stroke-dasharray="4 6" />
+              <circle cx="100" cy="100" r="56" fill="#05070f" stroke="#00f0ff" stroke-width="3" />
+              <polygon points="104,42 93,92 108,92 92,158 112,104 98,104" fill="#00f0ff" stroke="#ffffff" stroke-width="1.2" />
+            </svg>
+            <span style="font-family: var(--font-display); font-weight: 800; font-style: italic; font-size: 1.15rem; color: #ffffff;">THE TECHNOCRACY</span>
+          </div>
+          <p style="font-size: 0.8rem; color: #a1a1aa; max-width: 280px; line-height: 1.6; margin-bottom: 1.25rem;">
+            Official Technical Committee of National Institute of Technology, Raipur.
+          </p>
+          <ul style="list-style: none; font-family: var(--font-heading); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;">
+            <li style="margin-bottom: 0.5rem;"><a href="#events" style="color: #a1a1aa; text-decoration: none;">– Aavartan</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#events" style="color: #a1a1aa; text-decoration: none;">– Vigyaan</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#events" style="color: #a1a1aa; text-decoration: none;">– Ignite</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#sponsors" style="color: #a1a1aa; text-decoration: none;">– Sponsors</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#team" style="color: #a1a1aa; text-decoration: none;">– Team</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: CONTACT -->
+        <div>
+          <h4 style="font-family: var(--font-heading); font-size: 0.75rem; font-weight: bold; letter-spacing: 0.15em; text-transform: uppercase; color: #ffffff; margin-bottom: 1rem;">
+            CONTACT
+          </h4>
+          <div style="font-family: monospace; font-size: 0.75rem; color: #a1a1aa; display: flex; flex-direction: column; gap: 0.75rem;">
+            <a href="mailto:nitr.technocracy@gmail.com" style="color: #a1a1aa; text-decoration: none;">✉ nitr.technocracy@gmail.com</a>
+            <a href="mailto:aavartan@nitr.ac.in" style="color: #a1a1aa; text-decoration: none;">✉ aavartan@nitr.ac.in</a>
+            <span>📍 NIT Raipur, Raipur, CG 492013</span>
+          </div>
+        </div>
+
+        <!-- Col 3: CONNECT -->
+        <div>
+          <h4 style="font-family: var(--font-heading); font-size: 0.75rem; font-weight: bold; letter-spacing: 0.15em; text-transform: uppercase; color: #ffffff; margin-bottom: 1rem;">
+            LETS CONNECT
+          </h4>
+          <div style="display: flex; gap: 0.75rem; margin-bottom: 1.5rem; flex-wrap: wrap;">
+            <a href="https://facebook.com" target="_blank" rel="noreferrer" style="padding: 0.5rem 0.75rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #a1a1aa; text-decoration: none; font-size: 0.75rem;">FB</a>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer" style="padding: 0.5rem 0.75rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #a1a1aa; text-decoration: none; font-size: 0.75rem;">IG</a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" style="padding: 0.5rem 0.75rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #a1a1aa; text-decoration: none; font-size: 0.75rem;">LN</a>
+            <a href="https://x.com" target="_blank" rel="noreferrer" style="padding: 0.5rem 0.75rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #a1a1aa; text-decoration: none; font-size: 0.75rem;">TW</a>
+            <a href="https://youtube.com" target="_blank" rel="noreferrer" style="padding: 0.5rem 0.75rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; color: #a1a1aa; text-decoration: none; font-size: 0.75rem;">YT</a>
+          </div>
+          <a href="#hero" style="font-family: monospace; font-size: 0.7rem; color: #71717a; text-decoration: none;">↑ Back To Top</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-strip">
+        <span>LETS CONNECT : FB . IG . LN . TW . YT</span>
+        <span>MADE WITH MAGIC BY TECH TEAM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DYNAMIC DETAIL MODAL -->
+  <div id="detail-modal" class="modal-backdrop">
+    <div class="modal-box">
+      <button id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">✕</button>
+
+      <span id="modal-badge" style="display: inline-block; padding: 0.25rem 0.65rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; font-family: monospace; font-size: 0.65rem; color: var(--cyan-glow); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.75rem;">
+        EVENT DETAILS
+      </span>
+
+      <h2 id="modal-title" style="font-family: var(--font-display); font-size: 2rem; font-weight: 900; color: #ffffff; margin-bottom: 0.25rem;">
+        EVENT NAME
+      </h2>
+
+      <p id="modal-subtitle" style="font-family: monospace; font-size: 0.8rem; color: var(--purple-glow); margin-bottom: 1.25rem;">
+        Subtitle
+      </p>
+
+      <p id="modal-desc" style="font-size: 0.85rem; color: #d4d4d8; line-height: 1.6; margin-bottom: 1.5rem;">
+        Description
+      </p>
+
+      <div style="margin-bottom: 1.5rem;">
+        <h4 style="font-family: var(--font-heading); font-size: 0.8rem; color: #ffffff; text-transform: uppercase; margin-bottom: 0.75rem;">
+          Tracks & Categories
+        </h4>
+        <div id="modal-tracks" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem;"></div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+        <div style="padding: 1rem; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px;">
+          <h4 style="font-family: var(--font-heading); font-size: 0.75rem; color: var(--purple-glow); text-transform: uppercase; margin-bottom: 0.5rem;">Timeline</h4>
+          <div id="modal-timeline"></div>
+        </div>
+
+        <div style="padding: 1rem; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px;">
+          <h4 style="font-family: var(--font-heading); font-size: 0.75rem; color: var(--pink-glow); text-transform: uppercase; margin-bottom: 0.5rem;">Eligibility & Rewards</h4>
+          <p id="modal-eligibility" style="font-size: 0.75rem; color: #d4d4d8; margin-bottom: 0.75rem;"></p>
+          <div id="modal-prizes" style="padding: 0.5rem; background: #000; border: 1px solid rgba(255,255,255,0.1); font-family: monospace; font-size: 0.75rem; color: var(--cyan-glow);"></div>
+        </div>
+      </div>
+
+      <!-- Registration Notification Form -->
+      <div style="padding: 1.25rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px;">
+        <h4 style="font-family: var(--font-heading); font-size: 0.8rem; color: #ffffff; text-transform: uppercase; margin-bottom: 0.25rem;">
+          Express Interest / Registration Notification
+        </h4>
+        <p style="font-size: 0.75rem; color: #a1a1aa; margin-bottom: 1rem;">
+          Get notified when registration portals and rulebooks go live.
+        </p>
+
+        <form id="modal-interest-form" style="display: grid; grid-template-columns: 1fr 1fr auto; gap: 0.5rem;">
+          <input type="text" required placeholder="Leader / Team Name" style="padding: 0.6rem 0.85rem; background: #000; border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff; font-size: 0.75rem;" />
+          <input id="modal-email-input" type="email" required placeholder="Leader Email Address" style="padding: 0.6rem 0.85rem; background: #000; border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff; font-size: 0.75rem;" />
+          <button type="submit" class="btn-primary" style="font-size: 0.75rem; padding: 0.6rem 1.25rem;">Notify Me</button>
+        </form>
+        <div id="modal-form-success" style="display: none; padding: 0.75rem; background: rgba(0, 240, 255, 0.1); border: 1px solid var(--cyan-glow); color: var(--cyan-glow); font-family: monospace; font-size: 0.75rem; border-radius: 4px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pure Vanilla JavaScript Entry (works directly in VS Code Live Server & Vite) -->
+  <script src="script.js"></script>
+  <script src="/src/scripts/main.js"></script>
+</body>
+</html>
